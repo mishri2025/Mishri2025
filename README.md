@@ -59,11 +59,18 @@ A web application connecting food donors with people in need through donation ma
 
 ### 02. InteriorIQ | Semester 4
 
-**Interior Design Platform**
+**Interior Design Consultation & Management System**
 
-A Laravel-based web application focused on interior design services, user management and role-based authentication.
+A Laravel-based web application for interior design consultation, service booking and project management.
+
+**Key Features:**
+- Interior design consultation
+- Service booking
+- Project management
 
 **Tech Stack:** PHP, Laravel, MySQL
+
+[View Project](https://github.com/mishri2025/InteriorlQ-Laravel)
 
 ---
 
